@@ -386,7 +386,6 @@ The paper discusses the shared-LFSR architecture, clock-gating approach, correla
 
 The quantitative results presented in this README are derived from the paper and the repository's existing documentation.
 
-
 **Research Paper:** [View IEEE ACROSET 2026 Research Paper (PDF)](docs/IEEE_ACROSET_2026_Research_Paper.pdf)
 
 ---
